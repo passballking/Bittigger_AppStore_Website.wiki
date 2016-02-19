@@ -1,0 +1,2 @@
+一开始想到的是比较简单的就是用cookie，把用户帐号密码hash一下之后传到后端，后端用session存起来。
+后来看见spring security，觉得既然用了spring，要不要试一下spring security?不过发现spring security本身就是一个比较大的一层，应该是基于 filter 思想开发的，那现在有个问题就是后端只是提供数据的api，要不要进行权限管理？
